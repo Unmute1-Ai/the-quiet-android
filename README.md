@@ -3,6 +3,46 @@
 > *"You were never broken. The world was built for a default that was never you."*  
 > Built with and for Deaf, hard-of-hearing, and neurodivergent communities by Unmute1AI.
 
+## Visual walkthrough
+
+![Title screen with the four game modes](docs/walkthrough/01-title-screen.png)
+
+Title screen: the four modes (Spectrum, Resonate, The Ascent, Empathy Lab) plus Quick Play, Settings, Leaderboard and Guide.
+
+![Spectrum, Stripped stage](docs/walkthrough/02-spectrum-stripped.png)
+
+Mode I, Spectrum · Stripped: achromatopsia with a tiny vision radius; the hidden beacon only appears once you are close.
+
+![Spectrum, Flooded stage](docs/walkthrough/03-spectrum-flooded.png)
+
+Mode I, Spectrum · Flooded: sensory overload with saturated paths and yellow decoy beacons that are not the real goal.
+
+![Spectrum, Unmute stage](docs/walkthrough/04-spectrum-unmute.png)
+
+Mode I, Spectrum · Unmute: the same map rebuilt with universal design, wide vision and thick, clearly lit paths.
+
+![Spectrum complete end screen](docs/walkthrough/05-spectrum-complete.png)
+
+Spectrum complete: "The world didn't change. Access did." with Play Again, Try Resonate, Share and Home.
+
+![Resonate mode, resonance ring filling](docs/walkthrough/06-resonate.png)
+
+Mode II, Resonate: standing still next to a figure fills the orange resonance ring (moving fast pushes figures away).
+
+![The Ascent, floor 1 cleared](docs/walkthrough/07-the-climb.png)
+
+Mode III, The Ascent: floor 1 cleared (+369 pts), the timer resets for floor 2 of 80.
+
+![Empathy Lab condition toggles](docs/walkthrough/08-empathy-lab.png)
+
+Mode IV, Empathy Lab: toggle conditions (dyslexic letter drift, tinnitus, tunnel vision, motor tremor, inverted controls, diplopia) before entering the sandbox.
+
+![Mobile view with the floating touch joystick](docs/walkthrough/09-mobile-touch-joystick.png)
+
+Mobile (390x844): The Ascent with the floating touch thumbstick used on Android.
+
+_Captured 2026-12-28 from the real app served locally with `python -m http.server` and driven in headless Microsoft Edge with Playwright (desktop 1280x800, mobile 390x844). Sound and vibration cannot be shown in screenshots; no ad network is configured, so ads run in the app's built-in simulation mode (not shown)._
+
 ---
 
 ## 📱 What's New in this Android & Chrome Edition
